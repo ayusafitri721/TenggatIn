@@ -1,0 +1,5 @@
+1;Uji Aman;Pemrograman C;6;2;0
+2;Uji Segera;Basis Data;3;4;0
+3;Uji Mendesak;Struktur Data;1;3;0
+4;Uji Terlambat;Algoritma;-2;5;0
+5;Uji Selesai;Pemrograman C;2;3;1

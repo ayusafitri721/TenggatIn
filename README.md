@@ -41,7 +41,9 @@ Indonesia.
 | `versi1_awal.c` | Versi awal, sederhana (ada bug yang memang ditemukan saat uji). |
 | `versi2_final.c` | **Versi final & utama**, sesuai seluruh aturan spesifikasi. |
 | `versi3_tampilan.c` | Versi presentasi: ASCII art, warna ANSI, dan animasi. |
-| `data_tugas.txt` | Contoh data awal (7 tugas). |
+| `data_tugas.txt` | File kerja program: otomatis dimuat saat mulai, ditimpa saat keluar. |
+| `data_contoh.txt` | Salinan bersih 7 tugas, untuk dilampirkan sebagai "contoh data". |
+| `data_uji.txt` | Data untuk skenario test log (mencakup semua status urgensi). |
 | `CATATAN_PERBEDAAN.md` | Daftar perbedaan versi 1 vs versi 2 beserta buktinya. |
 | `HASIL_UJI.md` | Laporan hasil uji 7 skenario (Expected vs Actual). |
 | `CARA_MENJALANKAN.md` | Panduan kompilasi dan menjalankan di CMD Windows. |
@@ -118,6 +120,11 @@ Contoh:
 
 - `selesai` = `0` (belum) atau `1` (sudah).
 - Jika file belum ada, program mulai dengan data kosong tanpa error.
+
+Catatan penting: `data_tugas.txt` **ditimpa setiap kali program keluar**, jadi
+isinya berubah setelah dijalankan. Untuk laporan, lampirkan salinan bersih
+`data_contoh.txt`, dan gunakan `data_uji.txt` (berisi semua tingkat urgensi)
+saat menguji.
 
 ## Fungsi Penting
 

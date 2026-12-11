@@ -1,0 +1,7 @@
+1;Laporan Praktikum Algoritma;Dasar Pemrograman;3;2;0
+2;Makalah Sistem Informasi;Pengantar Sistem Informasi;5;4;0
+3;Tugas Normalisasi Tabel;Basis Data;-1;3;0
+4;Presentasi Struktur Data;Struktur Data;1;2;0
+5;Kuis Matematika Diskrit;Matematika Diskrit;0;1;0
+6;Resume Jurnal Penelitian;Metode Penelitian;7;2;1
+7;Latihan Soal Jurnal Umum;Akuntansi Dasar;2;3;0

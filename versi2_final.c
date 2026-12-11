@@ -313,6 +313,7 @@ void tambahTugas(void) {
         }
         printf("Input tidak valid. Masukkan angka lebih dari 0: ");
     }
+    printf("\n");
 
     baru.selesai = 0;
     data[jumlah] = baru;
@@ -349,6 +350,7 @@ void menuCariId(void) {
     while (!bacaAngka(&idCari)) {
         printf("Input tidak valid. Masukkan angka: ");
     }
+    printf("\n");
 
     /* Binary Search hanya sah bila terurut id, jadi salinan diurutkan dahulu. */
     for (i = 0; i < jumlah; i++) {
@@ -379,6 +381,7 @@ void menuCariMatkul(void) {
 
     printf("Masukkan nama mata kuliah: ");
     bacaBaris(kunci, sizeof(kunci));
+    printf("\n");
 
     ketemu = linearSearchMatkul(data, jumlah, kunci);
     if (ketemu == 0) {
@@ -418,6 +421,7 @@ void tandaiSelesai(void) {
     while (!bacaAngka(&idCari)) {
         printf("Input tidak valid. Masukkan angka: ");
     }
+    printf("\n");
 
     for (i = 0; i < jumlah; i++) {
         if (data[i].id == idCari) {
